@@ -1,0 +1,87 @@
+/* src/assets/main.css */
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+/* Contenedor principal centrado */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #dbe8f3b4, #f8f8f86e);
+  font-family: 'Arial', sans-serif;
+}
+
+/* Caja del formulario */
+.login-form {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Título del formulario */
+.login-form h1 {
+  text-align: center;
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Inputs */
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* Focus en inputs */
+.login-form input[type="text"]:focus,
+.login-form input[type="password"]:focus {
+  outline: none;
+  border-color: #d7e5f1b2;
+  box-shadow: 0 0 5px rgba(79, 172, 254, 0.5);
+}
+
+/* Botón */
+.login-form button {
+  padding: 12px;
+  background-color: #4facfe;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover del botón */
+.login-form button:hover {
+  background-color: #00f2fe;
+}
+
+/* Enlace "olvidé mi contraseña" */
+.login-form a {
+  text-align: center;
+  color: #4facfe;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.login-form a:hover {
+  color: #00c6fb;
+  text-decoration: underline;
+}
+
+
